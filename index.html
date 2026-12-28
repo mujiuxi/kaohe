@@ -409,7 +409,6 @@ function log(msg){ document.getElementById("updateLog").innerHTML = msg; }
 // 导出使用手册（Word 兼容格式，红色警示）
 function exportManual(){
   const R = s => `<span style="color:#C00000;font-weight:bold;">${s}</span>`;
-  const CODE = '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';
   const h2 = t => `<h2 style="color:#1A5FB4;font-size:15pt;margin:16pt 0 8pt;">${t}</h2>`;
   const h3 = t => `<h3 style="color:#1A5FB4;font-size:12pt;margin:10pt 0 6pt;">${t}</h3>`;
   const p = t => `<p style="font-size:11pt;line-height:1.8;margin:6pt 0;">${t}</p>`;
@@ -455,8 +454,8 @@ function exportManual(){
   ${li('别人更新后，刷新网页（或按 F5）即可看到最新结果。')}
   </ol>
   ${h3('3.2 更新权限验证码（仅更新数据时需要，查看数据无需验证）')}
-  ${p('<b style="color:#C00000;font-size:14pt;">更新权限验证码：' + CODE + '</b>')}
-  ${p('<span style="color:#C00000;">说明：查看数据不需要此验证码；只有向网页录入、更新数据时，才需要使用它验证一次。</span>')}
+  ${p('<b style="color:#C00000;font-size:14pt;">更新权限验证码：请向维护人索取（ghp_ 开头的一串字符）</b>')}
+  ${p('<span style="color:#C00000;">说明：查看数据不需要此验证码；只有向网页录入、更新数据时，才需要使用它验证一次。为保障数据安全，验证码不印在手册里，请通过微信等私下渠道向维护人索取。</span>')}
   ${h3('3.3 更新数据的操作流程（指定更新人）')}
   <ol>
   ${li('导入当月附件1，确认明细表已更新。')}
